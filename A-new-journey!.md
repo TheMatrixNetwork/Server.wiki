@@ -73,6 +73,7 @@ If you do want to become any of those i'll leave you a document here:
 
 Maybe you don't like to be furry and you wanna become a demon with fangs? Okay there's stuff for everyone..:
 * ![](https://i.imgur.com/fl5aanB.png)
+
 Just get the blocks needed and make an Altar!
 
 Well, if you did become a demon with fangs and if you are tired of not seeing the day.. this might be for you:
