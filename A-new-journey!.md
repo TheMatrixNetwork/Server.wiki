@@ -18,6 +18,7 @@ In order to choose any of those types of bending listed above do the command bel
 * ![](https://i.imgur.com/EDY7szg.png)
 
 Pretty sure you'll want to see the moves that you can bind to each of your 9 slots..
+Do the command below and place your element in front of it /b d (element)
 * ![](https://i.imgur.com/VCQ7vYd.png)
 
 Oh...wait... you know the moves but have no idea on how to use them nor what they do?
@@ -30,15 +31,15 @@ Now you've come across a more difficult choice..
 You'll need to choose a skill, something that you are notably good at...
 
 The matrix universe has quite some skills, such as : 
-- Devourer
-- Juggernaut
-- Swordsman
-- Arbalist (Not herbalist.. Arbalist.. Bows are way different than flowers..)
-- Vampire (which you can only get by becoming one) (How do i become one? It's somewhere on the wiki hehe!)
-- Fire Mage
-- Mage 
-- Priest 
-- Eidolon
+*  Devourer
+*  Juggernaut
+*  Swordsman
+*  Arbalist (Not herbalist.. Arbalist.. Bows are way different than flowers..)
+*  Vampire (which you can only get by becoming one) (How do i become one? It's somewhere on the wiki hehe!)
+*  Fire Mage
+*  Mage 
+*  Priest 
+*  Eidolon
 
 "Which one should i choose?"
 Well..
@@ -51,10 +52,10 @@ do the command and hover over the icons to read what each class does :
 
 After your decision making journey you'll have a delightful conversation about magic..
 Yes.. magic..
-* ![](https://i.imgur.com/l2K5Fnj.jpg)
+ ![](https://i.imgur.com/l2K5Fnj.jpg)
 
 How? Well, you'll need a nether star and a blaze rod to create your first wand!
-* ![](https://i.imgur.com/qWs5ZIe.png)
+ ![](https://i.imgur.com/qWs5ZIe.png)
 
 Well, there are different magic levels and to progress through and to get your spells you need SP
 SpellPoints, which you get by hitting players or mobs with your spells.
@@ -72,12 +73,12 @@ If you do want to become any of those i'll leave you a document here:
 *[https://drive.google.com/file/d/1gF6efE0bAsbtGGzn30jxrbN1q4h-Euom/view](https://drive.google.com/file/d/1gF6efE0bAsbtGGzn30jxrbN1q4h-Euom/view)
 
 Maybe you don't like to be furry and you wanna become a demon with fangs? Okay there's stuff for everyone..:
-* ![](https://i.imgur.com/fl5aanB.png)
+ ![](https://i.imgur.com/fl5aanB.png)
 
 Just get the blocks needed and make an Altar!
 
 Well, if you did become a demon with fangs and if you are tired of not seeing the day.. this might be for you:
-* ![](https://i.imgur.com/KDd6wxX.png)
+ ![](https://i.imgur.com/KDd6wxX.png)
 
 Now that you are aware of all species and everything that you can become.. let's go on with how to become stronger?
 Shall we?
@@ -92,7 +93,7 @@ So i might have left out purposely that spirits do exist..
 You have a connection to them, you just don't know it yet.
 
 There are sub-elements like spirit, light spirit and dark spirit.
-* ![](https://i.imgur.com/JWRifuS.png) 
+ ![](https://i.imgur.com/JWRifuS.png) 
 
 You can check how to get them on ./ag
 But everything comes with a price.. correct? 
@@ -106,7 +107,7 @@ What a humble being..wow..
 Well, you can still make your bending stronger but only in /warp wild because as you know /warp bending needs to be fair in order to be competitive, so bending and bending alone is the only thing allowed in this warp.
 
 But, where were we? You want to become strong in the terrible and scary factions world? Well, you can farm unarmed.
-* ![](https://i.imgur.com/LAJfghP.png)
+ ![](https://i.imgur.com/LAJfghP.png)
 How? You need to hit mobs and players with your fists or bending in order to get unarmed, the more unarmed you have the stronger your bending is.
 
 Unarmed does not have a maximum amount, but, it will only give you more strength along with other attributes until you reach 2000 levels.
