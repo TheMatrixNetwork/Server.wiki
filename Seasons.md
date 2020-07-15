@@ -3,7 +3,7 @@
 ## Synopsis
 _The "Arc" as we know it begins here. A new server known as EpicLuigi began at some point in 2012. The original characters originate here many of which have since outgrown or faded away from where we are now. This season is relatively peaceful for the most part it's merely the beginning of this server. The server at this time was very different through many practices, builds, and styles that are no longer considered acceptable today. This was a much different era perhaps best described as a sort of "Stone Age." One of the most notable practices of this era is the act of giving away **op**. Op is a quick command that gives the specified player every permission on the server. It was thrown around a bit over frequently here, but this was prior to any breaches in security on the server.
 This season ends with an admin known as BrotherGunn's retiring from the server. He gives away a lot of free items from his creative inventory to random players and announced his departure. The very next day the players who encountered him on his last day rejoined and found themselves on a Mooshroom island. Apparently he had logged in as all of them using his power as admin to destroy different pieces of the server. We believe his purpose of logging in as these other players was a way to throw off the trail; however the purpose of the mooshroom island remains unclear. [Head Admin] Godshawk comes online and resolves the situation resulting in Gunns' full ban from the server_
-### Known Players
+### Known Player Origins
 * Luigi - Owner
 * Mario - Co Owner
 * Godshawk - Head Admin
