@@ -2,7 +2,10 @@ First... **Welcome** !
 
 _You just joined Matrix, now what?_
 
-# Bending
+# **Bending**
+> Bending is a plugin that brings the universe of Avatar: The Last Airbender into Minecraft !
+
+***
 
 Let’s start by choosing a **Bending** style!
 
@@ -34,6 +37,16 @@ Now that you know what it does and have decided that you want it, you need to bi
 
 _This command will bind Airblade to the 5th slot of your hotbar!_
 
+## **Factions / Party sistems**
+
+> With this plugin players group up in Factions. 
+> You can claim your land and build your base there!
+> Leaders control who can can edit their faction land, therefore, you won't be able to be griefed, unless of course, raided.
+
+***
+
+Okay, lets start by making a faction.
+For this you'll have to choose a name.
 
 
 
