@@ -1,5 +1,5 @@
 Dear Player:
-__You just joined matrix, now what?
+_You just joined matrix, now what?_
 
 Chapter I - A new beginning!
  
