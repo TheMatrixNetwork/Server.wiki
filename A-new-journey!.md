@@ -26,6 +26,10 @@ To see the available moves of the element you chose, do the following:
 
 Now that you can see a list of the moves available, you need to bind those moves to a slot (1-9)
 
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/c86cbb12-e52c-4dad-9844-d138ab232348)
+
+
+
 
 
 
