@@ -1,7 +1,7 @@
-First... **Welcome** !  
+# First... **Welcome** !  
 _You just joined Matrix, now what?_
 
-# **Bending**
+## **Bending**
 > Bending is a plugin that brings the universe of Avatar: The Last Airbender into Minecraft !
 
 ***
@@ -66,7 +66,42 @@ Your faction information will then be displayed !
 Factions also has a chat function for you to chat with people !  
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/0ea18466-e3a2-42da-8120-b5d5a806b4f4)
 
-### **Mcmmo**
+## **Mcmmo**  
+_Uhh… what is this?_
+
+> McMMO is an RPG-like plugin that exists in the world of Minecraft and provides skill levelling, special abilities, brand new mechanics and a lot of PVP changes!
+
+***
+Since your journey has started you’ve probably noticed that you levelled up something like woodcutting, maybe excavation? The possibilities are endless !
+  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/cb4cb2f0-1b2b-4950-9331-ca74d1427bf5)  
+
+You will soon realise that most of the things that you can do in Minecraft… can be levelled ! 
+You can see your own stats by doing the **command**:  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/4fc40fd7-7524-4346-b97a-0a842abb8832)  
+
+It should show you this:  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/e63356a5-1a9c-459d-9302-7971b07dd4fd)  
+
+Each one of those has a different function and will unlock you different **skills / abilities / stats** ! To see and read about them do for example :  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/7bfc9aac-0ca8-49da-8a39-4f48c60b2a3c)  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/936d2d30-3b95-4211-99ed-8bcc71b6f509) 
+ 
+Unsure of what Archaeology does? Try doing :  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/b1c0f2c2-04b3-4ff5-9b95-7a7ff30a9e25)
+
+## Magic
+
+
+
+ 
+
+
+
+
+
+
+
 
 
 
