@@ -2,6 +2,8 @@
 _You just joined, now what?_
 
 
+***
+
 
 Basic Server commands to keep in mind:
 * /warps -> Check the full list of warps.  
