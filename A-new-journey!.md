@@ -5,6 +5,7 @@ _You just joined Matrix, now what?_
 # Bending
 
 Let’s start by choosing a **Bending** style!
+
 Matrix has:
 
 * **Air** - Very mobile, hit and run, relies / focused on movement to be efficient. 
