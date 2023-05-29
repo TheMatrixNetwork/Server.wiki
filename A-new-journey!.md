@@ -24,7 +24,11 @@ To see the available moves of the element you chose, do the following:
 
 ![b d](https://github.com/TheMatrixNetwork/Server/assets/66433133/15c5bb92-2b73-4edd-a6e9-a96f5e24d520)
 
-Now that you can see a list of the moves available, you need to bind those moves to a slot (1-9)
+Want to know what a move does? Easy !
+
+![b help](https://github.com/TheMatrixNetwork/Server/assets/66433133/024e9e27-3bc8-450c-b1c0-4c4bbd79c5e7)
+
+Now that you know what it does and have decided that you want it, you need to bind it to a slot (from 1-9)!
 
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/c86cbb12-e52c-4dad-9844-d138ab232348)
 
