@@ -1,5 +1,7 @@
-# DEAR PLAYER:
-# _You just joined Matrix, now what?_
+DEAR PLAYER:
+_You just joined Matrix, now what?_
+
+#Bending
 
 Let’s start by choosing a **Bending** style!
 Matrix has:
