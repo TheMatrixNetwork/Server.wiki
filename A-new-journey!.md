@@ -1,4 +1,4 @@
-DEAR PLAYER:
+First... Welcome !
 
 _You just joined Matrix, now what?_
 
