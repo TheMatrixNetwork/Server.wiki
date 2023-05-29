@@ -31,6 +31,7 @@ Want to know what a move does? Easy !
 Now that you know what it does and have decided that you want it, you need to bind it to a slot (from 1-9)!
 
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/c86cbb12-e52c-4dad-9844-d138ab232348)
+
 _This command will bind Airblade to the 5th slot of your hotbar!_
 
 
