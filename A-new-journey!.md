@@ -13,6 +13,11 @@ Matrix has:
 * **Water** - Hits hard, has a lot of utility and your defence becomes your offence.
 * **Chi Blocking** - Unlike the others, a fighting style. Risky but has a bigger reward, very tricky, hits very hard and can move very fast, has barely any defensive abilities though.
 
+Okay, now that you know a little bit about them, try them out!
+You can do this by doing the following **commands**:
+
+![b choose](https://github.com/TheMatrixNetwork/Server/assets/66433133/54857763-5dba-4642-bbc3-2bcde16ffeb2)
+
 
 
 
