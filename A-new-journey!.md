@@ -14,11 +14,16 @@ Matrix has:
 * **Water** - Hits hard, has a lot of utility and your defence becomes your offence.
 * **Chi Blocking** - Unlike the others, a fighting style. Risky but has a bigger reward, very tricky, hits very hard and can move very fast, has barely any defensive abilities though.
 
-Okay, now that you know a little bit about them, try them out!
+Okay, now that you know a little bit about them, let's choose one!
 
-You can do this by doing the following **commands**:
+You can do this by doing the following **command**:
 
 ![b choose](https://github.com/TheMatrixNetwork/Server/assets/66433133/54857763-5dba-4642-bbc3-2bcde16ffeb2)
+
+To see the available moves of the element you chose, do the following:
+![b d](https://github.com/TheMatrixNetwork/Server/assets/66433133/15c5bb92-2b73-4edd-a6e9-a96f5e24d520)
+
+Now that you can see a list of the moves available, you need to bind those moves to a slot (1-9)
 
 
 
