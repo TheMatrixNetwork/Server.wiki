@@ -1,5 +1,5 @@
-# First... **Welcome** !  
-_You just joined Matrix, now what?_
+# **Welcome to Matrix** !  
+_You just joined, now what?_
 
 ## **Bending**
 > Bending is a plugin that brings the universe of Avatar: The Last Airbender into Minecraft !
@@ -41,6 +41,8 @@ _This command will bind Airblade to the 5th slot of your hotbar!_
 > Leaders control who can can edit their faction land, therefore, you won't be able to be griefed, unless of course, raided.
 
 ***
+Factions is a super important plugin to ensure that people can't immediately grief your builds or to make sure that you don't accidentally kill your friends.  
+Bonding you under the same territory and essentially making you a team !
 
 Okay, lets start by making a faction.  
 For this you'll have to choose a name.  
@@ -90,11 +92,26 @@ Each one of those has a different function and will unlock you different **skill
 Unsure of what Archaeology does? Try doing :  
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/b1c0f2c2-04b3-4ff5-9b95-7a7ff30a9e25)
 
-## Magic
+## Magic  
+> Magic is a plugin that adds powerful magic wands, items, mobs and a lot more, specially in Matrix. With over 200 spells !
+
+***
+
+**Magic is a core part of the Matrix experience, providing powerful spells, utility, wands, armours and odd looking items !**  
+
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/38f1eb00-b953-4110-843a-310013e6c4a6)
+
+To start on your path to become the strongest Wizard to ever have lived, you'll first need a Wand !  
+Wands are craftable as can be seen below:  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/5ac05bb3-4dfc-42bb-8d66-5514be26cdac)
+ 
+
+
 
 
 
  
+
 
 
 
