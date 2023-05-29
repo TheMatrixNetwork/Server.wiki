@@ -1,3 +1,6 @@
+Dear Player:
+__You just joined matrix, now what?
+
 Chapter I - A new beginning!
  
 So, you just joined Matrix for your first time.
