@@ -12,6 +12,9 @@ Basic Server commands to keep in mind:
 * /rules -> To see the server rules! **Make sure you don't break them**.
 * /getrp -> To get the server's resource pack!
 
+***
+
+
 ## **Bending**
 > Bending is a plugin that brings the universe of Avatar: The Last Airbender into Minecraft !
 
