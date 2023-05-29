@@ -1,4 +1,5 @@
 DEAR PLAYER:
+
 _You just joined Matrix, now what?_
 
 # Bending
