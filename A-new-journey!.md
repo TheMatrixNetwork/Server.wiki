@@ -1,5 +1,4 @@
-First... **Welcome** !
-
+First... **Welcome** !  
 _You just joined Matrix, now what?_
 
 # **Bending**
@@ -7,8 +6,7 @@ _You just joined Matrix, now what?_
 
 ***
 
-Let’s start by choosing a **Bending** style!
-
+Let’s start by choosing a **Bending** style!  
 Matrix has:
 
 * **Air** - Very mobile, hit and run, relies / focused on movement to be efficient. 
@@ -17,8 +15,7 @@ Matrix has:
 * **Water** - Hits hard, has a lot of utility and your defence becomes your offence.
 * **Chi Blocking** - Unlike the others, a fighting style. Risky but has a bigger reward, very tricky, hits very hard and can move very fast, has barely any defensive abilities though.
 
-Okay, now that you know a little bit about them, let's choose one!
-
+Okay, now that you know a little bit about them, let's choose one!  
 You can do this by doing the following **command**:
 
 ![b choose](https://github.com/TheMatrixNetwork/Server/assets/66433133/54857763-5dba-4642-bbc3-2bcde16ffeb2)
@@ -37,7 +34,7 @@ Now that you know what it does and have decided that you want it, you need to bi
 
 _This command will bind Airblade to the 5th slot of your hotbar!_
 
-## **Factions / Party sistems**
+## **Factions**
 
 > With this plugin players group up in Factions. 
 > You can claim your land and build your base there!
@@ -45,8 +42,35 @@ _This command will bind Airblade to the 5th slot of your hotbar!_
 
 ***
 
-Okay, lets start by making a faction.
-For this you'll have to choose a name.
+Okay, lets start by making a faction.  
+For this you'll have to choose a name.  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/7bfc701e-3d5c-460c-8cbe-55029ffe5fd1)
+
+Okay, you want to invite your friends and build an empire? Here's how you do it:  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/91d2b824-078c-466a-979e-0979a413cf76)  
+
+Now, let's say that you've made a base or found a place that you like.  
+It's natural that you don't want it to be destroyed.  
+For you to prevent something like this you need to **claim** the chunk/s that you want !  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/e7466718-075b-4ced-a478-ace5fe7ec576)  
+
+**Claiming chunks requires money and power.** 
+Power is obtained by getting more members and staying alive for long periods of the time.  
+The more you die the more power you lose !  
+**This could make you vulnerable and other players may try to claim your faction chunks!**
+
+For you to see how much power you have you need to do the command:  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/f991e33d-dc2f-4ec9-9911-00c36654a856)  
+Your faction information will then be displayed !  
+
+Factions also has a chat function for you to chat with people !  
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/0ea18466-e3a2-42da-8120-b5d5a806b4f4)
+
+
+
+
+
+
 
 
 
