@@ -1,6 +1,13 @@
 # **Welcome to Matrix** !  
 _You just joined, now what?_
 
+Basic Server commands to keep in mind:
+* /warps -> Check the full list of Warps.  
+* /warp (warpname) -> To travel to that warp.
+* /sethome (name) -> Sets a home that you can teleport to.
+* /rules -> To see the server rules! **Make sure you don't break them**.
+* /getrp -> To get the server's resource pack!
+
 ## **Bending**
 > Bending is a plugin that brings the universe of Avatar: The Last Airbender into Minecraft !
 
