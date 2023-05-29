@@ -2,7 +2,7 @@
 _You just joined, now what?_
 
 Basic Server commands to keep in mind:
-* /warps -> Check the full list of Warps.  
+* /warps -> Check the full list of warps.  
 * /warp (warpname) -> To travel to that warp.
 * /sethome (name) -> Sets a home that you can teleport to.
 * /rules -> To see the server rules! **Make sure you don't break them**.
