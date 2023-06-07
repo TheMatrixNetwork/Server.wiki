@@ -115,10 +115,21 @@ Unsure of what Archaeology does? Try doing :
 
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/38f1eb00-b953-4110-843a-310013e6c4a6)
 
-To start on your path to become the strongest Wizard to ever have lived, you'll first need a Wand !  
-Wands are craftable as can be seen below:  
-![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/5ac05bb3-4dfc-42bb-8d66-5514be26cdac)
- 
+To start on your path to become the strongest Wizard to ever have lived, you'll first need a Wand !   
+Wands are craftable as can be seen below:    
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/5ac05bb3-4dfc-42bb-8d66-5514be26cdac)  
+
+You'll soon notice that the more you use spells the more SP and spell XP you get.   
+SP can be used to unlock other spells, for you to do this you need to click on an **_Enchantment Table_** while holding your wand.  
+This is where you'll be able to see ALL of your magic progress.  
+
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/672cd7ee-87bf-417d-9dc3-c66a2ba0ca9d) 
+  
+It's recommended that you hover your mouse through all the icons to learn what and where everything is! 
+Struggling to get SP? Kill magic entities like dragons, magic worms, any form of magic mob and explore the world !
+
+_**__Don't forget, if you think a spell is weak, grind it out! The more you use a spell the stronger it becomes!__**_
+
 
 
 
