@@ -48,7 +48,9 @@ Now that you know what it does and have decided that you want it, you need to bi
 
 _This command will bind Airblade to the 5th slot of your hotbar!_
 
+
 ## **Factions**
+_My friends and land!_ 
 
 > With this plugin players group up in Factions. 
 > You can claim your land and build your base there!
@@ -107,6 +109,7 @@ Unsure of what Archaeology does? Try doing :
 ![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/b1c0f2c2-04b3-4ff5-9b95-7a7ff30a9e25)
 
 ## Magic  
+_Wait, magic is a thing?!_
 > Magic is a plugin that adds powerful magic wands, items, mobs and a lot more, specially in Matrix. With over 200 spells !
 
 ***
@@ -129,6 +132,47 @@ It's recommended that you hover your mouse through all the icons to learn what a
 Struggling to get SP? Kill magic entities like dragons, magic worms, any form of magic mob and explore the world !
 
 _**__Don't forget, if you think a spell is weak, grind it out! The more you use a spell the stronger it becomes!__**_
+
+## Slimefun
+_Mad scientist time!_
+> Slimefun offers everything you could possibly imagine. From Backpacks to Jetpacks! Slimefun lets every player decide on their own how much they want to dive into Magic or Tech.
+We got everything from magical wands to nuclear reactors.
+We feature a magical altar, an electric power grid and even item transport systems.
+
+***
+Slimefun is always been extremely useful in Matrix as most players use it to craft a lot of strong items, useful storage systems, nuclear reactors and everything in between!  
+
+Requirements? Vanilla EXP (experience) levels!  
+For you to get started you need to first and foremost do the command **/sf guide**.  
+This will give you a book, that, when opened should show you this:  
+
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/f5c655a1-34d7-4e8f-9914-d16921744fff)  
+
+There's a lot of options and a lot of things to do, but, to start your journey you **must** unlock the **basic machines** section first! 
+Without them, there's not much you can do! 
+To do this, you just click on the machine you want to unlock. It is recommended that you unlock the "**Advancement Crafting**" first. 
+And don't worry, the Slimefun guide will tell you everything you need to do and know! 
+
+Okay, now that you have it unlocked, how do you build it? 
+
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/420105fb-739f-4a0b-b260-6594d7d8c51b) 
+
+If the "Multiblock" icon is showing, you need to follow the image and built it as it is.  
+Eg: 
+ 
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/00ee28ad-43a0-474d-9b9b-5892bc071833) 
+ 
+Which will look like this: 
+ 
+![image](https://github.com/TheMatrixNetwork/Server/assets/66433133/a2d18f66-59ef-418d-91c9-1a59afe1a3b7)
+
+
+
+ 
+
+
+
+
 
 
 
