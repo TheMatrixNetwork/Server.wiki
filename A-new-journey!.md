@@ -142,7 +142,7 @@ We feature a magical altar, an electric power grid and even item transport syste
 ***
 Slimefun is always been extremely useful in Matrix as most players use it to craft a lot of strong items, useful storage systems, nuclear reactors and everything in between!  
 
-Requirements? Vanilla EXP (experience) levels!  
+**Requirements?** **Vanilla EXP** (experience) **levels**!  
 For you to get started you need to first and foremost do the command **/sf guide**.  
 This will give you a book, that, when opened should show you this:  
 
